@@ -9,7 +9,6 @@
 ![Database](https://img.shields.io/badge/Database-MySQL-4479A1?style=for-the-badge)
 
 </div>
-
 ---
 
 ## 📖 Overview
