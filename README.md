@@ -1,4 +1,4 @@
-# SQL Learning Journey 🚀
+# SQL Learning Journey 
 
 <div align="center">
 
